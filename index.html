@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TVK Palladam Campaign | தவெக பல்லடம் பரப்புரை</title>
+  <meta name="description" content="TVK Palladam Campaign — Tamilaga Vettri Kazhagam Palladam Town & Constituency event gallery, CM Joseph Vijay vision, TVK flag heritage, and bilingual Tamil/English showcase." />
+  <link rel="icon" type="image/svg+xml" href="assets/tvk-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="TVK Palladam Campaign Home">
+        <img src="assets/tvk-logo.svg" alt="TVK Official Logo" class="brand-logo-img" width="42" height="42" />
+        <span class="brand-text">
+          <strong data-i18n="brand.title">TVK Palladam Campaign</strong>
+          <small data-i18n="brand.subtitle">Tiruppur West • Tamil Nadu</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#flag-leader" data-i18n="nav.vision">Flag &amp; Leader</a>
+        <a href="#quotes" data-i18n="nav.quotes">Quotes</a>
+        <a href="#timeline" data-i18n="nav.timeline">Event Story</a>
+        <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="#contact" data-i18n="nav.contact">Office</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Bilingual Tamil / English Translator Toggle Button -->
+        <button
+          type="button"
+          class="lang-toggle"
+          id="langToggleBtn"
+          aria-label="Switch language between English and Tamil"
+          title="Translate between Tamil & English (Shortcut: T)"
+        >
+          <span class="lang-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </span>
+          <span class="lang-pill lang-en active" data-lang-label="en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-pill lang-ta" data-lang-label="ta">தமிழ்</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <a href="#flag-leader" data-i18n="nav.vision">Flag &amp; Leader</a>
+    <a href="#quotes" data-i18n="nav.quotes">Quotes</a>
+    <a href="#timeline" data-i18n="nav.timeline">Event Story</a>
+    <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+    <a href="#contact" data-i18n="nav.contact">Office</a>
+  </div>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero" id="hero">
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge hero-enter">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Tamilaga Vettri Kazhagam • Palladam Constituency</span>
+          </div>
+
+          <h1 class="hero-title hero-enter delay-1" data-i18n="hero.title">TVK Palladam Campaign</h1>
+
+          <p class="hero-motto hero-enter delay-2" data-i18n="hero.motto">
+            “All lives are equal by birth — walking street by street with the people of Palladam.”
+          </p>
+
+          <p class="hero-desc hero-enter delay-2" data-i18n="hero.desc">
+            A visual chronicle of our Palladam Town &amp; Pongalur grassroots outreach: office inaugurations, welfare drives, public rallies, and evening door-to-door dialogues under the leadership of Thalapathy Joseph Vijay.
+          </p>
+
+          <div class="hero-ctas hero-enter delay-3">
+            <a href="#gallery" class="btn btn-gold">
+              <span data-i18n="hero.ctaGallery">Explore Sorted Gallery</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#flag-leader" class="btn btn-outline">
+              <span data-i18n="hero.ctaFlag">TVK Flag &amp; CM Vision</span>
+            </a>
+          </div>
+
+          <div class="hero-stats hero-enter delay-3">
+            <div class="stat-card">
+              <span class="stat-num" data-count="86">86</span>
+              <span class="stat-label" data-i18n="hero.statPhotos">Sorted Event Photos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="4">4</span>
+              <span class="stat-label" data-i18n="hero.statChapters">Campaign Chapters</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">தமிழ் / EN</span>
+              <span class="stat-label" data-i18n="hero.statLang">Instant Translation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase: CM Joseph Vijay Tribute + Animated TVK Flag -->
+        <div class="hero-showcase hero-enter delay-2">
+          <div class="vijay-hero-frame" data-lightbox-id="tribute-01" role="button" tabindex="0" aria-label="View CM Joseph Vijay Tribute Photo">
+            <img
+              src="assets/photos/tribute/tribute-01.jpg"
+              alt="CM Joseph Vijay and Anand alias Govindaraj — TVK Palladam Town Campaign Tribute"
+              class="vijay-hero-img"
+              loading="eager"
+            />
+            <div class="vijay-hero-overlay">
+              <span class="vijay-tag" data-i18n="hero.vijayTag">Future CM Vision • Thalapathy Vijay</span>
+              <p class="vijay-sub" data-i18n="hero.vijaySub">Always in Our Leader's Path — Palladam Town</p>
+            </div>
+          </div>
+
+          <!-- Floating Animated Mini TVK Flag Badge -->
+          <div
+            class="hero-flag-float"
+            data-lightbox-custom="assets/tvk-flag.svg"
+            data-cap-en="Official Tamilaga Vettri Kazhagam (TVK) Flag"
+            data-cap-ta="தமிழக வெற்றிக் கழகம் (தவெக) அதிகாரப்பூர்வக் கொடி"
+            role="button"
+            tabindex="0"
+            aria-label="Inspect Official TVK Flag"
+          >
+            <div class="waving-flag-wrap compact">
+              <img src="assets/tvk-flag.svg" alt="Tamilaga Vettri Kazhagam Flag" class="tvk-flag-svg" />
+              <div class="flag-sheen" aria-hidden="true"></div>
+            </div>
+            <span class="flag-float-caption" data-i18n="hero.flagCaption">Official TVK Flag</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Slogan Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>★ பிறப்பொக்கும் எல்லா உயிர்க்கும்</span>
+        <span>★ ALL LIVES ARE EQUAL BY BIRTH</span>
+        <span>★ மக்கள் பணியே மகேசன்</span>
+        <span>★ SERVICE TO PEOPLE IS SERVICE TO GOD</span>
+        <span>★ TVK PALLADAM CAMPAIGN</span>
+        <span>★ தவெக பல்லடம் பரப்புரை</span>
+        <span>★ பிறப்பொக்கும் எல்லா உயிர்க்கும்</span>
+        <span>★ ALL LIVES ARE EQUAL BY BIRTH</span>
+        <span>★ மக்கள் பணியே மகேசன்</span>
+        <span>★ SERVICE TO PEOPLE IS SERVICE TO GOD</span>
+        <span>★ TVK PALLADAM CAMPAIGN</span>
+        <span>★ தவெக பல்லடம் பரப்புரை</span>
+      </div>
+    </div>
+
+    <!-- Section 1: TVK Flag Heritage & CM Joseph Vijay Spotlight -->
+    <section class="section section-light" id="flag-leader">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="flagSec.kicker">Identity &amp; Leadership</span>
+          <h2 class="section-title" data-i18n="flagSec.title">The TVK Flag &amp; CM Joseph Vijay Vision</h2>
+          <p class="section-subtitle" data-i18n="flagSec.subtitle">
+            Rooted in equality, Tamil pride, and fearless public service across every ward of Palladam.
+          </p>
+        </div>
+
+        <div class="flag-leader-grid">
+          <!-- Interactive Animated TVK Flag & Logo Card -->
+          <article class="flag-card reveal-up">
+            <div class="flag-stage">
+              <div class="flagpole" aria-hidden="true">
+                <span class="finial"></span>
+                <span class="pole"></span>
+              </div>
+              <div
+                class="waving-flag-wrap large"
+                data-lightbox-custom="assets/tvk-flag.svg"
+                data-cap-en="Official Tamilaga Vettri Kazhagam (TVK) Flag — Twin War Elephants & 28-Star Vaagai Emblem"
+                data-cap-ta="தமிழக வெற்றிக் கழகம் (தவெக) அதிகாரப்பூர்வக் கொடி — இரு போர் யானைகள் & 28 நட்சத்திர வாகை மலர்"
+                role="button"
+                tabindex="0"
+              >
+                <img src="assets/tvk-flag.svg" alt="Animated Tamilaga Vettri Kazhagam Official Flag" class="tvk-flag-svg" />
+                <div class="flag-sheen" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="flag-logo-showcase">
+              <div
+                class="official-logo-box"
+                data-lightbox-custom="assets/tvk-logo.svg"
+                data-cap-en="TVK Official Circular Emblem Logo — Palladam Campaign Crest"
+                data-cap-ta="தவெக அதிகாரப்பூர்வ வட்ட இலச்சினை (லோகோ) — பல்லடம் பரப்புரைச் சின்னம்"
+                role="button"
+                tabindex="0"
+              >
+                <img src="assets/tvk-logo.svg" alt="TVK Official Emblem Logo" class="official-logo-img" />
+                <div>
+                  <strong data-i18n="flagSec.logoTitle">Official TVK Emblem Logo</strong>
+                  <span data-i18n="flagSec.logoSub">Click logo or flag to inspect full vector crest</span>
+                </div>
+              </div>
+              <div class="flag-asset-links">
+                <a href="assets/tvk-flag.svg" target="_blank" rel="noopener" class="asset-pill" data-i18n="flagSec.openFlag">Open Flag SVG</a>
+                <a href="assets/tvk-logo.svg" target="_blank" rel="noopener" class="asset-pill" data-i18n="flagSec.openLogo">Open Logo SVG</a>
+              </div>
+            </div>
+
+            <div class="flag-info">
+              <h3 data-i18n="flagSec.cardTitle">Symbolism of Our Banner</h3>
+              <p class="flag-lead" data-i18n="flagSec.cardDesc">
+                Carried proudly at every Palladam rally and doorstep campaign, the TVK flag unites courage, prosperity, and triumph.
+              </p>
+              <div class="symbol-chips">
+                <div class="symbol-chip active" data-symbol="crimson">
+                  <span class="swatch swatch-red"></span>
+                  <div>
+                    <strong data-i18n="flagSec.symRedTitle">Crimson Red</strong>
+                    <span data-i18n="flagSec.symRedDesc">Courage, sacrifice &amp; social justice</span>
+                  </div>
+                </div>
+                <div class="symbol-chip" data-symbol="gold">
+                  <span class="swatch swatch-gold"></span>
+                  <div>
+                    <strong data-i18n="flagSec.symGoldTitle">Golden Yellow</strong>
+                    <span data-i18n="flagSec.symGoldDesc">Prosperity, wisdom &amp; Tamil heritage</span>
+                  </div>
+                </div>
+                <div class="symbol-chip" data-symbol="elephants">
+                  <span class="swatch swatch-ivory"></span>
+                  <div>
+                    <strong data-i18n="flagSec.symEleTitle">Twin Elephants</strong>
+                    <span data-i18n="flagSec.symEleDesc">Collective strength &amp; protection</span>
+                  </div>
+                </div>
+                <div class="symbol-chip" data-symbol="vaagai">
+                  <span class="swatch swatch-vaagai"></span>
+                  <div>
+                    <strong data-i18n="flagSec.symVaaTitle">Vaagai Flower</strong>
+                    <span data-i18n="flagSec.symVaaDesc">Triumph of truth &amp; people's victory</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Side: CM Joseph Vijay & Palladam Leadership Cards -->
+          <div class="leader-stack">
+            <div class="leader-card reveal-up delay-1">
+              <div class="leader-media" data-lightbox-id="tribute-01" role="button" tabindex="0">
+                <img
+                  src="assets/photos/tribute/tribute-01.jpg"
+                  alt="CM Joseph Vijay — Chief Minister Vision Poster with Anand alias Govindaraj, Palladam Town"
+                  loading="lazy"
+                />
+              </div>
+              <div class="leader-body">
+                <span class="leader-badge" data-i18n="leader.vijayBadge">CM Joseph Vijay Tribute</span>
+                <h3 data-i18n="leader.vijayTitle">Thalapathy Joseph Vijay — People's Chief Minister Vision</h3>
+                <p data-i18n="leader.vijayDesc">
+                  With the resounding aspiration “Chief Minister Vijay — Always Following Our Leader’s Path,” Palladam cadres champion clean governance, youth empowerment, and welfare for every family.
+                </p>
+                <div class="leader-meta">
+                  <span data-i18n="leader.localRep">Featured: Anand (a) Govindaraj • Palladam Town</span>
+                  <button type="button" class="leader-zoom-btn" data-lightbox-id="tribute-01" data-i18n="common.viewPhoto">View Full Photo</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="leader-mini-grid">
+              <article class="mini-highlight reveal-up delay-2" data-lightbox-id="rally-01">
+                <img
+                  src="assets/photos/rally/rally-01.jpg"
+                  alt="Real TVK flags flying at Pongalur Union Rally"
+                  loading="lazy"
+                />
+                <div class="mini-highlight-cap">
+                  <strong data-i18n="leader.rallyTitle">TVK Flags at Pongalur Rally</strong>
+                  <span data-i18n="leader.rallySub">Live event flag mobilization</span>
+                </div>
+              </article>
+
+              <article class="mini-highlight reveal-up delay-3" data-lightbox-id="office-01">
+                <img
+                  src="assets/photos/office/office-01.jpg"
+                  alt="TVK Palladam Town Leadership Poster — Panappalayam Check Post"
+                  loading="lazy"
+                />
+                <div class="mini-highlight-cap">
+                  <strong data-i18n="leader.officeTitle">Palladam Town Leadership</strong>
+                  <span data-i18n="leader.officeSub">Adv. A.S. Ramamoorthy &amp; Team</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Quotes & Manifesto Voices -->
+    <section class="section section-dark quotes-section" id="quotes">
+      <div class="container">
+        <div class="section-header light reveal-up">
+          <span class="section-kicker gold" data-i18n="quotesSec.kicker">Voices of Change</span>
+          <h2 class="section-title" data-i18n="quotesSec.title">Inspiring Quotes &amp; Campaign Ideals</h2>
+          <p class="section-subtitle" data-i18n="quotesSec.subtitle">
+            Timeless wisdom and grassroots conviction guiding every step of the TVK Palladam Campaign.
+          </p>
+        </div>
+
+        <!-- Interactive Spotlight Quote Carousel -->
+        <div class="quote-carousel reveal-scale" aria-live="polite">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <blockquote class="active-quote-text" id="activeQuoteText"></blockquote>
+          <p class="active-quote-author" id="activeQuoteAuthor"></p>
+          <div class="quote-controls">
+            <button type="button" class="q-nav-btn" id="prevQuoteBtn" aria-label="Previous quote">‹</button>
+            <div class="quote-dots" id="quoteDots" role="tablist" aria-label="Select quote"></div>
+            <button type="button" class="q-nav-btn" id="nextQuoteBtn" aria-label="Next quote">›</button>
+          </div>
+        </div>
+
+        <!-- 4 Quote Cards Grid -->
+        <div class="quotes-grid" id="quotesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Event Timeline / Campaign Journey -->
+    <section class="section section-warm" id="timeline">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="timelineSec.kicker">Event Chronology</span>
+          <h2 class="section-title" data-i18n="timelineSec.title">How the Palladam Event Unfolded</h2>
+          <p class="section-subtitle" data-i18n="timelineSec.subtitle">
+            Every photograph from our campaign archives has been sorted into four distinct chapters — select any phase to jump straight into its gallery.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <button type="button" class="timeline-card reveal-up" data-jump-category="office">
+            <span class="timeline-step">01</span>
+            <h3 data-i18n="chapters.office.title">Office &amp; Cadre Honors</h3>
+            <p data-i18n="chapters.office.desc">
+              Palladam Town Office meetings, appointment handovers, women's wing delegations, and traditional shawl honors.
+            </p>
+            <span class="timeline-count" data-i18n="chapters.office.count">34 Event Photos →</span>
+          </button>
+
+          <button type="button" class="timeline-card reveal-up delay-1" data-jump-category="rally">
+            <span class="timeline-step">02</span>
+            <h3 data-i18n="chapters.rally.title">Public Rallies &amp; Welfare</h3>
+            <p data-i18n="chapters.rally.desc">
+              Street gatherings outside Palladam &amp; Pongalur offices with TVK flags flying and essential welfare distributions.
+            </p>
+            <span class="timeline-count" data-i18n="chapters.rally.count">12 Event Photos →</span>
+          </button>
+
+          <button type="button" class="timeline-card reveal-up delay-2" data-jump-category="doorstep">
+            <span class="timeline-step">03</span>
+            <h3 data-i18n="chapters.doorstep.title">Door-to-Door Drive</h3>
+            <p data-i18n="chapters.doorstep.desc">
+              Golden-hour visits to residential homes, handing out campaign booklets and greeting families, youth, and elders.
+            </p>
+            <span class="timeline-count" data-i18n="chapters.doorstep.count">12 Event Photos →</span>
+          </button>
+
+          <button type="button" class="timeline-card reveal-up delay-3" data-jump-category="evening">
+            <span class="timeline-step">04</span>
+            <h3 data-i18n="chapters.evening.title">Evening Trade &amp; Streets</h3>
+            <p data-i18n="chapters.evening.desc">
+              Illuminated evening outreach across local pharmacies, grocery shops, and ward corners across Palladam.
+            </p>
+            <span class="timeline-count" data-i18n="chapters.evening.count">25 Event Photos →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Sorted Event Photo Gallery -->
+    <section class="section section-light" id="gallery">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="gallerySec.kicker">Sorted Photo Archive</span>
+          <h2 class="section-title" data-i18n="gallerySec.title">Palladam Event Photo Gallery</h2>
+          <p class="section-subtitle" data-i18n="gallerySec.subtitle">
+            Browse all 86 unique photographs from our campaign archives organized by event phase. Click any photograph to inspect full-screen with bilingual captions.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="gallery-toolbar reveal-up">
+          <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filter gallery by event chapter"></div>
+          <div class="gallery-count-pill" id="galleryCountPill"></div>
+        </div>
+
+        <!-- Masonry / Responsive Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Campaign Office & Contact -->
+    <section class="section section-crimson" id="contact">
+      <div class="container contact-grid reveal-up">
+        <div class="contact-info">
+          <span class="section-kicker gold" data-i18n="contactSec.kicker">Campaign Headquarters</span>
+          <h2 data-i18n="contactSec.title">TVK Palladam Town Head Office</h2>
+          <p class="contact-lead" data-i18n="contactSec.desc">
+            Serving the citizens of Palladam Assembly Constituency and Tiruppur West District with open doors and direct grassroots engagement.
+          </p>
+          <div class="address-box">
+            <div>
+              <strong data-i18n="contactSec.addrLabel">Office Address</strong>
+              <p data-i18n="contactSec.addrValue">Panappalayam Check Post, Panappalayam, Palladam, Tiruppur – 641664, Tamil Nadu</p>
+            </div>
+            <div>
+              <strong data-i18n="contactSec.leadLabel">Town Wing Leadership</strong>
+              <p data-i18n="contactSec.leadValue">Adv. A.S. Ramamoorthy (Town Secretary) &amp; Anand (a) Govindaraj (Palladam Town)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-banner-card" data-lightbox-id="rally-02">
+          <img
+            src="assets/photos/rally/rally-02.jpg"
+            alt="Crowd outside TVK Palladam Town Head Office banner"
+            loading="lazy"
+          />
+          <div class="banner-cap" data-i18n="contactSec.photoCap">
+            TVK Palladam Town Head Office — Public Gathering
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/tvk-logo.svg" alt="TVK Official Logo" class="brand-logo-img footer-logo-img" width="46" height="46" />
+        <div>
+          <strong data-i18n="footer.title">TVK Palladam Campaign</strong>
+          <p data-i18n="footer.motto">All Lives Are Equal By Birth • Service to People Is Service to God</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="back-to-top" id="backToTopBtn" data-i18n="footer.top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lb-close" id="lbCloseBtn" aria-label="Close lightbox">×</button>
+      <button type="button" class="lb-nav lb-prev" id="lbPrevBtn" aria-label="Previous photo">‹</button>
+      <figure class="lb-figure">
+        <img id="lbImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+        <figcaption class="lb-caption">
+          <span class="lb-cat" id="lbCategory"></span>
+          <p id="lbCaptionText"></p>
+          <span class="lb-counter" id="lbCounter"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lb-nav lb-next" id="lbNextBtn" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
